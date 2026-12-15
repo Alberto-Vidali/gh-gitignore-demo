@@ -1,3 +1,4 @@
 New text file
 
 Text line for demonstrate the usage of git push command
+Another text line
